@@ -12,21 +12,18 @@ public class Course {
         }
         this.credits = credits;
     }
-
     public void setPrice(double price) {
         if (price < 0) {
             throw new IllegalArgumentException("Price must not be negative");
         }
         this.price = price;
     }
-
     public void setTitle(String title) {
         if (title == null || title.trim().isEmpty()) {
             throw new IllegalArgumentException("Title can not be empty");
         }
         this.title = title;
     }
-
     public Course(String title, int credits, double price) {
         this.id = nextId++;
         setTitle(title);
@@ -34,5 +31,25 @@ public class Course {
         setCredits(credits);
         this.open = true;
     }
+    public Course(String title) {
+        this(title, 3, 0);
+
+    }
+    public String getTitle() {
+        return title;
+    }
+    public int getCredits() {
+        return credits;
+    }
+    public double getPrice() {
+        return price;
+    }
+    public int getId() {
+        return id;
+    }
+    public boolean isOpen() {
+        return open;
+    }
+
 
 }
