@@ -67,10 +67,25 @@ public class Course {
         double newPrice = price - price * percent / 100;
         setPrice(newPrice);
     }
+
     @Override
     public String toString() {
         return "Course{id=" + id + ", title=" + title + ", credits=" + credits + ", price=" + price + ", open=" + open + "}";
     }
+
+    public boolean isFree() {
+        return price == 0;
+    }
+
+    public void openEnrollment() {
+        open = true;
+
+    }
+
+    public void closeEnrollment() {
+        open = false;
+    }
+
 }
 
 
