@@ -25,6 +25,26 @@ public class Main{
         System.out.println(itp.isFree());
         itp.closeEnrollment();
         System.out.println(itp.toString());
+
+        System.out.println("===getting open courses===");
+        Course[] open = university.getOpenCourses();
+        for (int i = 0; i < open.length; i++) {
+            System.out.println(open[i]);
+        }
+
+
+        System.out.println("===remove by id===");
+        System.out.println(university.removeById(2));
+        university.printAll();
+        System.out.println(university.removeById(2026)); // removing non exist
+
+
+        System.out.println("===invalid input===");
+        try {
+            new Course("Bad", 0, 20000);
+        } catch (IllegalArgumentException exception) {
+            System.out.println("Rejected " + exception.getMessage());
+        }
     }
 
 }
