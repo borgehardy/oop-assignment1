@@ -36,7 +36,7 @@ public class Course {
     }
 
     public Course(String title) {
-        this(title, 3, 0);
+        this(title, 2, 0);
 
     }
 
