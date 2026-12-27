@@ -42,4 +42,14 @@ public class University {
         }
         return false;
     }
+    public double averagePrice() {
+        if (courseAmount == 0) {
+            throw new IllegalStateException("There are no courses");
+        }
+        double sum = 0d;
+        for(int i = 0; i < courseAmount; i++) {
+            sum += courses[i].getPrice();
+        }
+        return sum / courseAmount;
+    }
 }
