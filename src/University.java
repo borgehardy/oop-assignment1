@@ -71,4 +71,13 @@ public class University {
         }
         return result;
     }
+
+    public void printAll() {
+        if (courseAmount == 0){
+            throw new IllegalStateException("There are no courses");
+        }
+        for (int i = 0; i < courseAmount; i++) {
+            System.out.println(courses[i]);
+        }
+    }
 }
